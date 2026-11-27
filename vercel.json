@@ -1,0 +1,16 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "vibe-sable\\.vercel\\.app"
+        }
+      ],
+      "destination": "https://tony.newpang.kr/:path*",
+      "statusCode": 301
+    }
+  ]
+}
